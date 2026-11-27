@@ -4,35 +4,35 @@
 
 | Company | Cases |
 |---|---|
-| [Spotify](spotify.md) | 94 |
+| [Spotify](spotify.md) | 99 |
 | [Yandex](yandex.md) | 91 |
 | [Avito](avito.md) | 90 |
-| [Alfa-Bank](alfa-bank.md) | 68 |
-| [DoorDash](doordash.md) | 61 |
-| [Sber](sber.md) | 59 |
+| [Alfa-Bank](alfa-bank.md) | 70 |
+| [DoorDash](doordash.md) | 68 |
+| [Sber](sber.md) | 60 |
+| [Meta](meta.md) | 51 |
 | [VK](vk.md) | 51 |
+| [Microsoft](microsoft.md) | 51 |
+| [X5 Tech](x5-tech.md) | 50 |
 | [Pinterest](pinterest.md) | 48 |
-| [Meta](meta.md) | 46 |
-| [Netflix](netflix.md) | 38 |
-| [MTS](mts.md) | 37 |
-| [LinkedIn](linkedin.md) | 36 |
+| [LinkedIn](linkedin.md) | 43 |
+| [Netflix](netflix.md) | 42 |
+| [MTS](mts.md) | 39 |
 | [T-Bank](t-bank.md) | 33 |
-| [Instacart](instacart.md) | 31 |
-| [Airbnb](airbnb.md) | 27 |
-| [Microsoft](microsoft.md) | 26 |
-| [Booking.com](booking-com.md) | 24 |
-| [Grab](grab.md) | 22 |
-| [Lyft](lyft.md) | 22 |
-| [Walmart](walmart.md) | 22 |
-| [Apple](apple.md) | 20 |
-| [Databricks](databricks.md) | 20 |
-| [Shopify](shopify.md) | 19 |
-| [Expedia Group](expedia-group.md) | 19 |
-| [Algolia](algolia.md) | 18 |
-| [Etsy](etsy.md) | 18 |
-| [Yandex Lavka](yandex-lavka.md) | 15 |
-| [Mercari](mercari.md) | 15 |
-| [Zillow](zillow.md) | 15 |
-| [VTB](vtb.md) | 14 |
+| [Instacart](instacart.md) | 33 |
+| [Wildberries](wildberries.md) | 28 |
+| [Airbnb](airbnb.md) | 28 |
+| [Booking.com](booking-com.md) | 26 |
+| [GetYourGuide](getyourguide.md) | 24 |
+| [Nubank](nubank.md) | 24 |
+| [Lyft](lyft.md) | 24 |
+| [Databricks](databricks.md) | 24 |
+| [Uber](uber.md) | 23 |
+| [Grab](grab.md) | 23 |
+| [Trendyol](trendyol.md) | 23 |
+| [VTB](vtb.md) | 23 |
+| [Walmart](walmart.md) | 23 |
+| [Shopify](shopify.md) | 22 |
+| [Amazon](amazon.md) | 21 |
 
 Other companies: [filter on effectsize.io](https://effectsize.io/).

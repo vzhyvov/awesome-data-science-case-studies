@@ -4,6 +4,7 @@ How Airbnb solved product analytics, experimentation and ML problems, newest fir
 
 | Case | Topic | Year | Source |
 |---|---|---|---|
+| [How Airbnb builds Trust for Guests and Hosts using AI Agents with LangGraph](https://effectsize.io/cases/how-airbnb-builds-trust-for-guests-and-hosts-using-ai-agents/) | LLM in analytics | 2026 | [original](https://www.youtube.com/watch?v=NUgaWmws0XQ) |
 | [CASTLE: training natural language search before the first real query](https://effectsize.io/cases/castle-training-natural-language-search-before-the-first/) | Search | 2026 | [original](https://medium.com/airbnb-engineering/castle-training-natural-language-search-before-the-first-real-query-3818ef8b4828) |
 | [Personalization without user identity](https://effectsize.io/cases/personalization-without-user-identity/) | Personalization | 2026 | [original](https://medium.com/airbnb-engineering/personalization-without-user-identity-8e7891a1d486) |
 | [The guest journey, updated in real time: extending Airbnb’s sequence recommender with Chronon](https://effectsize.io/cases/the-guest-journey-updated-in-real-time-extending-airbnb-s/) | Recommendations | 2026 | [original](https://medium.com/airbnb-engineering/the-guest-journey-updated-in-real-time-extending-airbnbs-sequence-recommender-with-chronon-8f1582578553) · [code](https://effectsize.io/cases/the-guest-journey-updated-in-real-time-extending-airbnb-s/) |
