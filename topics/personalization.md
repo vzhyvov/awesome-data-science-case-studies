@@ -148,4 +148,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [How we use ‘Visual cues’ to aid shopping in Tier 3/4 markets](https://effectsize.io/cases/how-we-use-visual-cues-to-aid-shopping-in-tier-3-4-markets/) | Meesho | 2022 | [original](https://medium.com/meesho-tech/how-we-use-visual-cues-to-aid-shopping-in-tier-3-4-markets-9940a2c878d2) |
 | [Machine Learning in Bank Pricing. VBP](https://effectsize.io/cases/machine-learning-in-bank-pricing-vbp/) | Glowbyte | 2022 | [original](https://habr.com/ru/companies/glowbyte/articles/646093/) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

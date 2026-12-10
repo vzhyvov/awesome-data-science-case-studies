@@ -790,4 +790,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Finding what matters in reviews. The experience of the Yandex geosearch developers](https://effectsize.io/cases/finding-what-matters-in-reviews-the-experience-of-the-yandex/) | Yandex | 2022 | [original](https://habr.com/ru/companies/yandex/articles/665132/) |
 | [A Rare Case: How We Taught Neural Networks to Identify Animal Diseases](https://effectsize.io/cases/a-rare-case-how-we-taught-neural-networks-to-identify-animal/) | Rosselkhozbank | 2022 | [original](https://habr.com/ru/companies/rshb/articles/646179/) · [code](https://effectsize.io/cases/a-rare-case-how-we-taught-neural-networks-to-identify-animal/) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

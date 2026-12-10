@@ -150,4 +150,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [In-house monitoring of Payments success rate](https://effectsize.io/cases/in-house-monitoring-of-payments-success-rate/) | Blinkit | 2022 | [original](https://lambda.blinkit.com/in-house-monitoring-of-payments-success-rate-6339e248e300) |
 | [How Ranking Time Series Data Can Identify Abnormal Behaviour](https://effectsize.io/cases/how-ranking-time-series-data-can-identify-abnormal-behaviour/) |  | 2022 | [original](https://towardsdatascience.com/how-ranking-timeseries-data-can-identify-abnormal-behaviour-475c7fd21fb5) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

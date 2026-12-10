@@ -1,8 +1,10 @@
-# Data Science Case Studies: ML, A/B Testing and Product Analytics
+# Awesome Data Science Case Studies [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> ML, A/B testing and product analytics case studies from real companies.
 
 How real companies solved product analytics, experimentation and machine-learning problems: case studies from engineering blogs and conference talks, grouped by topic. Each entry has the company, the year, a link to the original and a structured digest.
 
-![cases](https://img.shields.io/badge/cases-3841-6B4EE6) ![companies](https://img.shields.io/badge/companies-765-6B4EE6) ![updated](https://img.shields.io/badge/updated-2026--12--09-lightgrey) ![license](https://img.shields.io/badge/license-CC_BY_4.0-lightgrey)
+![cases](https://img.shields.io/badge/cases-3841-6B4EE6) ![companies](https://img.shields.io/badge/companies-765-6B4EE6) ![updated](https://img.shields.io/badge/updated-2026--12--10-lightgrey) ![license](https://img.shields.io/badge/license-CC_BY_4.0-lightgrey)
 
 **Jump to:** [A/B testing](topics/ab-testing.md) · [Recommendations](topics/recsys.md) · [Search](topics/search.md) · [Causal inference](topics/causal.md) · [LLM in analytics](topics/llm-in-analytics.md) · [Fraud](topics/fraud.md) · [All topics](#contents) · [By company](companies/README.md) · [CSV / JSON](data/)
 
@@ -345,7 +347,7 @@ Setup for other clients: **[effectsize.io/mcp](https://effectsize.io/mcp/)** · 
 
 ## Related
 
-- [data-ml-engineering-blogs](https://github.com/vzhyvov/data-ml-engineering-blogs) — data science and ML engineering blogs by industry (with OPML).
+- [awesome-data-ml-engineering-blogs](https://github.com/vzhyvov/awesome-data-ml-engineering-blogs) — data science and ML engineering blogs by industry (with OPML).
 - [effectsize.io](https://effectsize.io) — browse and filter the cases, read the digests.
 
 ## Contributing
@@ -354,7 +356,7 @@ Know a strong case study — a real product problem and a disclosed method? [Sug
 
 ## Cite
 
-effectsize.io, *Data Science Case Studies*, https://github.com/vzhyvov/data-science-case-studies (use “Cite this repository”).
+effectsize.io, *Data Science Case Studies*, https://github.com/vzhyvov/awesome-data-science-case-studies (use “Cite this repository”).
 
 ## License
 

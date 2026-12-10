@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "effectsize.io"
     website: "https://effectsize.io"
-url: "https://github.com/vzhyvov/data-science-case-studies"
+url: "https://github.com/vzhyvov/awesome-data-science-case-studies"
 license: CC-BY-4.0
-date-released: "2026-12-09"
+date-released: "2026-12-10"
 keywords: [data science, machine learning, A/B testing, case studies, product analytics]

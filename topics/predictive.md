@@ -371,4 +371,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Video analytics in production. How artificial intelligence works where humans cannot cope](https://effectsize.io/cases/video-analytics-in-production-how-artificial-intelligence/) | Evraz | 2022 | [original](https://habr.com/ru/companies/evraz/articles/581882/) |
 | [Sales Pipeline Management with Machine Learning: A Lightweight Two-Layer Ensemble Classifier Framework](https://effectsize.io/cases/sales-pipeline-management-with-machine-learning-a/) | PayPal | 2022 | [original](https://medium.com/paypal-tech/sales-pipeline-management-with-machine-learning-15398bab913b) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

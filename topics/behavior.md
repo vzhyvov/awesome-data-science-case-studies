@@ -64,4 +64,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Where to go on a Friday evening if you are in St. Petersburg. Comparing geoclustering algorithms](https://effectsize.io/cases/where-to-go-on-a-friday-evening-if-you-are-in-st-petersburg/) | Citymobil | 2022 | [original](https://habr.com/ru/companies/citymobil/articles/649063/) |
 | [The habit-building research behind your Duolingo streak](https://effectsize.io/cases/the-habit-building-research-behind-your-duolingo-streak/) | Duolingo | 2022 | [original](https://blog.duolingo.com/how-duolingo-streak-builds-habit) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

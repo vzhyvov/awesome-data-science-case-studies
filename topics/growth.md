@@ -86,4 +86,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Games people play: raising app visits for a mobile operator](https://effectsize.io/cases/games-people-play-raising-app-visits-for-a-mobile-operator/) | MegaFon | 2022 | [original](https://habr.com/ru/companies/megafon/articles/657715/) |
 | [How we built Asana's Marketing Measurement Capabilities to power global customer growth](https://effectsize.io/cases/how-we-built-asana-s-marketing-measurement-capabilities-to/) | Asana | 2022 | [original](https://asana.com/inside-asana/marketing-measurement-capabilities) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

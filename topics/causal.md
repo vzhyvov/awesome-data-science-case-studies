@@ -192,4 +192,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Methods for inferring Causality](https://effectsize.io/cases/methods-for-inferring-causality/) |  | 2022 | [original](https://towardsdatascience.com/methods-for-inferring-causality-52e4144f6865/) |
 | [Close Enough? A Large-Scale Exploration of Non-Experimental Approaches to Advertising Measurement](https://effectsize.io/cases/close-enough-a-large-scale-exploration-of-non-experimental/) | Meta | 2022 | [original](https://arxiv.org/abs/2201.07055) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

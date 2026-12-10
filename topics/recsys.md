@@ -565,4 +565,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Researching how less-streamed podcasts can reach their potential](https://effectsize.io/cases/researching-how-less-streamed-podcasts-can-reach-their/) | Spotify | 2022 | [original](https://research.atspotify.com/2022/01/researching-how-less-streamed-podcasts-can-reach-their-potential) |
 | [How We Built: An Early-Stage Machine Learning Model for Recommendations](https://effectsize.io/cases/how-we-built-an-early-stage-machine-learning-model-for/) | Peloton | 2022 | [original](https://www.onepeloton.com/press/articles/how-we-built-machine-learning) · [code](https://effectsize.io/cases/how-we-built-an-early-stage-machine-learning-model-for/) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

@@ -103,4 +103,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Search journey towards better experimentation practices](https://effectsize.io/cases/search-journey-towards-better-experimentation-practices/) | Spotify | 2022 | [original](https://engineering.atspotify.com/2022/02/search-journey-towards-better-experimentation-practices) |
 | [It takes a Flywheel to Fly: Kickstarting and Keeping the A/B testing Momentum](https://effectsize.io/cases/it-takes-a-flywheel-to-fly-kickstarting-and-keeping-the-a-b/) | Microsoft | 2020 | [original](https://www.microsoft.com/en-us/research/articles/it-takes-a-flywheel-to-fly-kickstarting-and-keeping-the-a-b-testing-momentum/) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

@@ -438,4 +438,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Real-time ranking at Faire part 2: the feature store](https://effectsize.io/cases/real-time-ranking-at-faire-part-2-the-feature-store/) | Faire | 2022 | [original](https://craft.faire.com/real-time-ranking-at-faire-part-2-the-feature-store-3f1013d3fe5d) |
 | [Rethinking Zomato Search (Part One)](https://effectsize.io/cases/rethinking-zomato-search-part-one/) | Zomato | 2022 | [original](https://zomato.com/blog/rethinking-zomato-search-pt-1) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

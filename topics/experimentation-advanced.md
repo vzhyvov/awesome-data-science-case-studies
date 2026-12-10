@@ -153,4 +153,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Adaptive Experimentation with Delayed Binary Feedback](https://effectsize.io/cases/adaptive-experimentation-with-delayed-binary-feedback/) | JD.com | 2022 | [original](https://arxiv.org/abs/2202.00846) |
 | [Cluster-randomized experiments at Glovo](https://effectsize.io/cases/cluster-randomized-experiments-at-glovo/) | Glovo | 2022 | [original](https://medium.com/glovo-engineering/cluster-randomized-experiments-at-glovo-175fa84d13f5) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

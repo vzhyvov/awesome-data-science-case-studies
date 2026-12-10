@@ -92,4 +92,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Goodhart's Law and the Dangers of Metric Selection with A/B Testing](https://effectsize.io/cases/goodhart-s-law-and-the-dangers-of-metric-selection-with-a-b/) |  | 2022 | [original](https://towardsdatascience.com/goodharts-law-and-the-dangers-of-metric-selection-with-a-b-testing-91b48d1c1bef) |
 | [Beyond Customer Lifetime Valuation: Measuring the Value of Acquisition and Retention for Subscription Services](https://effectsize.io/cases/beyond-customer-lifetime-valuation-measuring-the-value-of/) | Netflix | 2022 | [original](http://allentran.github.io/static/bellmania.pdf) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

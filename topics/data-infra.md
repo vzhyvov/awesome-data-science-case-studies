@@ -118,4 +118,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Multi-dispatch event logging](https://effectsize.io/cases/multi-dispatch-event-logging-2/) | Deliveroo | 2022 | [original](https://deliveroo.engineering/2022/01/13/multi-dispatch-event-logging) |
 | [Imputing Missing Values for Categorical Attributes, at Scale](https://effectsize.io/cases/imputing-missing-values-for-categorical-attributes-at-scale/) | Compass | 2022 | [original](https://medium.com/compass-true-north/imputing-missing-values-for-categorical-attributes-at-scale-e9e05f7346d8) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

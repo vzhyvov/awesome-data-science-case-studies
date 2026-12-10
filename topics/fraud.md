@@ -163,4 +163,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [How our content abuse defense systems work to keep members safe](https://effectsize.io/cases/how-our-content-abuse-defense-systems-work-to-keep-members/) | LinkedIn | 2022 | [original](https://linkedin.com/blog/engineering/trust-and-safety/how-our-content-abuse-defense-systems-work-to-keep-members-safe) |
 | [Evaluation of classification models on unbalanced production data](https://effectsize.io/cases/evaluation-of-classification-models-on-unbalanced-production/) | Badoo | 2022 | [original](https://medium.com/bumble-tech/evaluation-of-classification-models-on-unbalanced-production-data-ae5735229410) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

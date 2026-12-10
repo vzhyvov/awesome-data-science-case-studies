@@ -388,4 +388,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Patterns of Trustworthy Experimentation: Pre-Experiment Stage](https://effectsize.io/cases/patterns-of-trustworthy-experimentation-pre-experiment-stage/) | Microsoft | 2020 | [original](https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-pre-experiment-stage/) |
 | [A/B Testing and Covid-19: Data-Driven Decisions in Times of Uncertainty](https://effectsize.io/cases/a-b-testing-and-covid-19-data-driven-decisions-in-times-of/) | Microsoft | 2020 | [original](https://www.microsoft.com/en-us/research/articles/a-b-testing-and-covid-19-data-driven-decisions-in-times-of-uncertainty/) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

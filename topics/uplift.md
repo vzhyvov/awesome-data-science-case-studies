@@ -87,4 +87,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [GCF: Generalized Causal Forest for Heterogeneous Treatment Effect Estimation in Online Marketplace](https://effectsize.io/cases/gcf-generalized-causal-forest-for-heterogeneous-treatment/) | DiDi | 2022 | [original](https://arxiv.org/abs/2203.10975) |
 | [Building for Balance](https://effectsize.io/cases/building-for-balance/) | Instacart | 2022 | [original](https://tech.instacart.com/building-for-balance-e61fb9511893) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._

@@ -52,4 +52,4 @@ Newest first · [← all topics](README.md) · [filter and read on effectsize.io
 | [Clickstream analysis for monitoring microservices](https://effectsize.io/cases/clickstream-analysis-for-monitoring-microservices/) | Trendyol | 2022 | [original](https://medium.com/trendyol-tech/clickstream-analysis-for-monitoring-microservices-54ec1f9ae300) |
 | [How Datadog uses Datadog to gain visibility into the Datadog user experience](https://effectsize.io/cases/how-datadog-uses-datadog-to-gain-visibility-into-the-datadog/) | Datadog | 2022 | [original](https://datadoghq.com/blog/engineering/how-datadog-uses-datadog-to-gain-visibility-into-the-datadog-user-experience) |
 
-_Updated 2026-12-09 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
+_Updated 2026-12-10 from [effectsize.io](https://effectsize.io). Ask your AI agent about these cases: [connect over MCP](https://effectsize.io/mcp/)._
